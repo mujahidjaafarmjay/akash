@@ -1,0 +1,24 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "AKASH INTERIOR DESIGNS HOMES CONSTRUCTION COMPANY LIMITED",
+  "main": "tailwind.config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mujahidjaafarmjay/akash.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mujahidjaafarmjay/akash/issues"
+  },
+  "homepage": "https://github.com/mujahidjaafarmjay/akash#readme",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

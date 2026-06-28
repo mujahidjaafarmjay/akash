@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Portfolio | AKASH Interior Designs & Construction</title>
+    <meta name="description" content="View our portfolio of luxury residential and commercial projects. Interior design, building construction, and architectural excellence by AKASH.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS Frameworks & Libraries -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0A2342',
+                        gold: '#C8A34D',
+                        'light-gray': '#F5F5F5',
+                        'dark-gray': '#2C2C2C',
+                        accent: '#F59E0B',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .filter-btn.active {
+            background-color: #C8A34D;
+            color: white;
+            border-color: #C8A34D;
+        }
+        .portfolio-item.hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-white dark:bg-dark-gray text-navy dark:text-white transition-colors duration-300">
+
+    <main-header></main-header>
+
+    <main class="pt-20">
+        <!-- Page Header -->
+        <section class="relative h-[40vh] flex items-center justify-center bg-navy text-white overflow-hidden">
+            <div class="absolute inset-0 opacity-30">
+                <img src="assets/images/res-4.jpg" alt="Portfolio Banner" class="w-full h-full object-cover">
+            </div>
+            <div class="relative z-10 text-center" data-aos="fade-up">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">Our Portfolio</h1>
+                <nav class="flex justify-center space-x-2 text-sm md:text-base">
+                    <a href="index.html" class="hover:text-gold transition-colors">Home</a>
+                    <span>/</span>
+                    <span class="text-gold">Portfolio</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Portfolio Filter -->
+        <section class="py-12 px-4 md:px-8">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex flex-wrap justify-center gap-4 mb-12" data-aos="fade-up">
+                    <button class="filter-btn active px-6 py-2 border-2 border-gray-200 dark:border-gray-700 rounded-full font-bold transition-all hover:border-gold" data-filter="all">All Projects</button>
+                    <button class="filter-btn px-6 py-2 border-2 border-gray-200 dark:border-gray-700 rounded-full font-bold transition-all hover:border-gold" data-filter="interior">Interior</button>
+                    <button class="filter-btn px-6 py-2 border-2 border-gray-200 dark:border-gray-700 rounded-full font-bold transition-all hover:border-gold" data-filter="construction">Construction</button>
+                    <button class="filter-btn px-6 py-2 border-2 border-gray-200 dark:border-gray-700 rounded-full font-bold transition-all hover:border-gold" data-filter="architecture">Architecture</button>
+                    <button class="filter-btn px-6 py-2 border-2 border-gray-200 dark:border-gray-700 rounded-full font-bold transition-all hover:border-gold" data-filter="commercial">Commercial</button>
+                </div>
+
+                <!-- Portfolio Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+                    <!-- Item 1 -->
+                    <div class="portfolio-item interior" data-aos="fade-up" data-aos-delay="100">
+                        <div class="group relative overflow-hidden rounded-xl bg-navy cursor-pointer" onclick="openModal(1)">
+                            <img src="assets/images/res-1.jpg" alt="Luxury Living Room" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-60">
+                            <div class="absolute inset-0 p-8 flex flex-col justify-end transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                <span class="text-gold font-bold uppercase tracking-widest text-xs mb-2">Interior Design</span>
+                                <h4 class="text-white text-2xl font-bold">Luxury Living Room</h4>
+                                <p class="text-gray-300 text-sm mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">A blend of modern elegance and comfort in Lekki, Lagos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="portfolio-item construction" data-aos="fade-up" data-aos-delay="200">
+                        <div class="group relative overflow-hidden rounded-xl bg-navy cursor-pointer" onclick="openModal(2)">
+                            <img src="assets/images/res-2.jpg" alt="Modern Duplex" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-60">
+                            <div class="absolute inset-0 p-8 flex flex-col justify-end transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                <span class="text-gold font-bold uppercase tracking-widest text-xs mb-2">Construction</span>
+                                <h4 class="text-white text-2xl font-bold">Modern Duplex</h4>
+                                <p class="text-gray-300 text-sm mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">Turn-key residential construction in Abuja.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="portfolio-item interior" data-aos="fade-up" data-aos-delay="300">
+                        <div class="group relative overflow-hidden rounded-xl bg-navy cursor-pointer" onclick="openModal(3)">
+                            <img src="assets/images/res-3.jpg" alt="Contemporary Kitchen" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-60">
+                            <div class="absolute inset-0 p-8 flex flex-col justify-end transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                <span class="text-gold font-bold uppercase tracking-widest text-xs mb-2">Interior Design</span>
+                                <h4 class="text-white text-2xl font-bold">Contemporary Kitchen</h4>
+                                <p class="text-gray-300 text-sm mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">Minimalist kitchen design with premium finishes.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="portfolio-item architecture" data-aos="fade-up" data-aos-delay="100">
+                        <div class="group relative overflow-hidden rounded-xl bg-navy cursor-pointer" onclick="openModal(4)">
+                            <img src="https://images.unsplash.com/photo-1503387762-592dea58ef23?auto=format&fit=crop&q=80&w=800" alt="Corporate Plaza" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-60">
+                            <div class="absolute inset-0 p-8 flex flex-col justify-end transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                <span class="text-gold font-bold uppercase tracking-widest text-xs mb-2">Architecture</span>
+                                <h4 class="text-white text-2xl font-bold">Corporate Plaza</h4>
+                                <p class="text-gray-300 text-sm mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">Modern office complex architectural design.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="portfolio-item commercial" data-aos="fade-up" data-aos-delay="200">
+                        <div class="group relative overflow-hidden rounded-xl bg-navy cursor-pointer" onclick="openModal(5)">
+                            <img src="assets/images/res-5.jpg" alt="Boutique Hotel Interior" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-60">
+                            <div class="absolute inset-0 p-8 flex flex-col justify-end transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                <span class="text-gold font-bold uppercase tracking-widest text-xs mb-2">Commercial</span>
+                                <h4 class="text-white text-2xl font-bold">Boutique Hotel</h4>
+                                <p class="text-gray-300 text-sm mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">Luxury hotel lobby and suite interior design.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 6 -->
+                    <div class="portfolio-item construction" data-aos="fade-up" data-aos-delay="300">
+                        <div class="group relative overflow-hidden rounded-xl bg-navy cursor-pointer" onclick="openModal(6)">
+                            <img src="assets/images/res-6.jpg" alt="Industrial Warehouse" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-60">
+                            <div class="absolute inset-0 p-8 flex flex-col justify-end transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                <span class="text-gold font-bold uppercase tracking-widest text-xs mb-2">Construction</span>
+                                <h4 class="text-white text-2xl font-bold">Industrial Hub</h4>
+                                <p class="text-gray-300 text-sm mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">Large-scale industrial facility construction.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Detail Modal (Glassmorphism) -->
+        <div id="projectModal" class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-navy/80 backdrop-blur-md hidden opacity-0 transition-opacity duration-300">
+            <div class="bg-white dark:bg-navy w-full max-w-5xl max-h-[90vh] overflow-y-auto rounded-2xl shadow-2xl relative">
+                <button onclick="closeModal()" class="absolute top-6 right-6 text-2xl text-navy dark:text-white hover:text-gold transition-colors z-10">
+                    <i class="fas fa-times"></i>
+                </button>
+                <div id="modalContent">
+                    <!-- Content will be injected by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <section class="py-20 bg-gold text-white text-center">
+            <div class="max-w-4xl mx-auto px-4" data-aos="zoom-in">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6">Inspired by Our Work?</h2>
+                <p class="text-lg mb-10 opacity-90">Let's start your project today. From design to completion, we handle it all.</p>
+                <a href="contact.html" class="px-10 py-4 bg-navy text-white font-bold rounded-lg hover:bg-white hover:text-navy transition-all shadow-xl">Get Started</a>
+            </div>
+        </section>
+    </main>
+
+    <main-footer></main-footer>
+
+    <!-- JavaScript Files -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // Portfolio Filtering
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterBtns.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                portfolioItems.forEach(item => {
+                    if (filterValue === 'all' || item.classList.contains(filterValue)) {
+                        item.classList.remove('hidden');
+                        gsap.fromTo(item, {opacity: 0, scale: 0.9}, {opacity: 1, scale: 1, duration: 0.4});
+                    } else {
+                        item.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // Modal Logic
+        const modal = document.getElementById('projectModal');
+        const modalContent = document.getElementById('modalContent');
+
+        const projects = {
+            1: {
+                title: "Luxury Living Room",
+                category: "Interior Design",
+                client: "Mr. Adebayo",
+                location: "Lekki Phase 1, Lagos",
+                duration: "3 Months",
+                budget: "$25,000",
+                scope: "Interior Decoration, Lighting Design, Bespoke Furniture",
+                materials: "Italian Marble, Oak Wood, Velvet Fabrics",
+                status: "Completed",
+                image: "assets/images/res-1.jpg",
+                description: "This project involved a complete overhaul of a 100sqm living space. We combined classical elements with modern luxury to create a sophisticated environment for hosting and relaxation."
+            },
+            2: {
+                title: "Modern Duplex",
+                category: "Building Construction",
+                client: "Dr. Ojo",
+                location: "Maitama, Abuja",
+                duration: "14 Months",
+                budget: "$450,000",
+                scope: "Architectural Design, Civil Works, Finishing",
+                materials: "Reinforced Concrete, Glass Curtains, Smart Home Tech",
+                status: "Completed",
+                image: "assets/images/res-2.jpg",
+                description: "A state-of-the-art 5-bedroom duplex featuring smart home automation, a private cinema, and a rooftop terrace."
+            },
+            3: {
+                title: "Contemporary Kitchen",
+                category: "Interior Design",
+                client: "Mrs. Smith",
+                location: "Victoria Island, Lagos",
+                duration: "2 Months",
+                budget: "$15,000",
+                scope: "Kitchen Remodeling, Cabinetry, Appliance Integration",
+                materials: "Quartz Countertops, High-Gloss Laminates",
+                status: "Completed",
+                image: "assets/images/res-3.jpg",
+                description: "A sleek, functional kitchen designed for a culinary enthusiast, maximizing space and natural light."
+            },
+            4: {
+                title: "Corporate Plaza",
+                category: "Architecture",
+                client: "Global Holdings Ltd",
+                location: "Ikeja, Lagos",
+                duration: "18 Months",
+                budget: "$1.2 Million",
+                scope: "Architectural Design, Structural Engineering, Project Supervision",
+                materials: "Steel Frame, Solar Glass, Aluminum Cladding",
+                status: "Completed",
+                image: "https://images.unsplash.com/photo-1503387762-592dea58ef23?auto=format&fit=crop&q=80&w=800",
+                description: "An iconic 6-story office building designed with sustainability and modern work culture in mind."
+            },
+            5: {
+                title: "Boutique Hotel",
+                category: "Commercial",
+                client: "Elegance Group",
+                location: "Enugu, Nigeria",
+                duration: "24 Months",
+                budget: "$800,000",
+                scope: "Full Interior Fit-out, FF&E Procurement",
+                materials: "Custom Carpets, Brass Accents, Local Artwork",
+                status: "Completed",
+                image: "assets/images/res-5.jpg",
+                description: "A luxury boutique hotel project focusing on local heritage and international luxury standards."
+            },
+            6: {
+                title: "Industrial Hub",
+                category: "Construction",
+                client: "Akash Logistics",
+                location: "Ogun State, Nigeria",
+                duration: "10 Months",
+                budget: "$300,000",
+                scope: "Foundation, Steel Structure, Flooring",
+                materials: "Pre-engineered Steel, Epoxy Flooring",
+                status: "Completed",
+                image: "assets/images/res-6.jpg",
+                description: "A high-capacity warehouse and logistics center designed for efficiency and durability."
+            }
+        };
+
+        function openModal(id) {
+            const project = projects[id];
+            modalContent.innerHTML = `
+                <div class="flex flex-col lg:flex-row">
+                    <div class="w-full lg:w-1/2">
+                        <img src="${project.image}" alt="${project.title}" class="w-full h-full object-cover max-h-[60vh] lg:max-h-none">
+                    </div>
+                    <div class="w-full lg:w-1/2 p-8 md:p-12">
+                        <span class="text-gold font-bold uppercase tracking-widest text-sm mb-2 block">${project.category}</span>
+                        <h2 class="text-3xl md:text-4xl font-bold mb-6">${project.title}</h2>
+                        <p class="text-gray-600 dark:text-gray-300 mb-8">${project.description}</p>
+
+                        <div class="grid grid-cols-2 gap-y-6 gap-x-4 border-t border-gray-100 dark:border-gray-800 pt-8">
+                            <div>
+                                <h5 class="text-xs uppercase text-gray-400 font-bold mb-1">Client</h5>
+                                <p class="font-bold">${project.client}</p>
+                            </div>
+                            <div>
+                                <h5 class="text-xs uppercase text-gray-400 font-bold mb-1">Location</h5>
+                                <p class="font-bold">${project.location}</p>
+                            </div>
+                            <div>
+                                <h5 class="text-xs uppercase text-gray-400 font-bold mb-1">Duration</h5>
+                                <p class="font-bold">${project.duration}</p>
+                            </div>
+                            <div>
+                                <h5 class="text-xs uppercase text-gray-400 font-bold mb-1">Budget</h5>
+                                <p class="font-bold">${project.budget}</p>
+                            </div>
+                            <div class="col-span-2">
+                                <h5 class="text-xs uppercase text-gray-400 font-bold mb-1">Scope</h5>
+                                <p class="font-bold text-sm">${project.scope}</p>
+                            </div>
+                            <div class="col-span-2">
+                                <h5 class="text-xs uppercase text-gray-400 font-bold mb-1">Materials Used</h5>
+                                <p class="font-bold text-sm">${project.materials}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+            modal.classList.remove('hidden');
+            gsap.to(modal, {opacity: 1, duration: 0.3});
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            gsap.to(modal, {opacity: 0, duration: 0.3, onComplete: () => {
+                modal.classList.add('hidden');
+                document.body.style.overflow = '';
+            }});
+        }
+
+        // Close modal on click outside
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>

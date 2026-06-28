@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akashinteriordesigns.com.ng/sitemap.xml

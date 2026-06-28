@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construction & Design Blog | AKASH Interior Designs & Construction</title>
+    <meta name="description" content="Stay updated with the latest trends in interior design, construction tips, and architectural innovations from AKASH experts.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS Frameworks & Libraries -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0A2342',
+                        gold: '#C8A34D',
+                        'light-gray': '#F5F5F5',
+                        'dark-gray': '#2C2C2C',
+                        accent: '#F59E0B',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white dark:bg-dark-gray text-navy dark:text-white transition-colors duration-300">
+
+    <main-header></main-header>
+
+    <main class="pt-20">
+        <!-- Page Header -->
+        <section class="relative h-[40vh] flex items-center justify-center bg-navy text-white overflow-hidden">
+            <div class="absolute inset-0 opacity-30">
+                <img src="https://images.unsplash.com/photo-1541888946425-d81bb19480c5?auto=format&fit=crop&q=80&w=1200" alt="Blog Banner" class="w-full h-full object-cover">
+            </div>
+            <div class="relative z-10 text-center" data-aos="fade-up">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">Insights & Updates</h1>
+                <nav class="flex justify-center space-x-2 text-sm md:text-base">
+                    <a href="index.html" class="hover:text-gold transition-colors">Home</a>
+                    <span>/</span>
+                    <span class="text-gold">Blog</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Featured Post -->
+        <section class="py-20 px-4 md:px-8 max-w-7xl mx-auto">
+            <div class="flex flex-col lg:flex-row bg-white dark:bg-navy/30 rounded-3xl overflow-hidden shadow-2xl border border-gray-100 dark:border-white/5" data-aos="fade-up">
+                <div class="w-full lg:w-3/5 h-[400px] lg:h-auto">
+                    <img src="assets/images/res-1.jpg" alt="Featured Post" class="w-full h-full object-cover">
+                </div>
+                <div class="w-full lg:w-2/5 p-8 md:p-12 flex flex-col justify-center">
+                    <span class="text-gold font-bold uppercase tracking-widest text-xs mb-4 block">Interior Design</span>
+                    <h2 class="text-3xl font-bold mb-6 hover:text-gold transition-colors cursor-pointer">Transforming Small Spaces: 5 Creative Luxury Solutions</h2>
+                    <p class="text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">
+                        Learn how to maximize your living area without compromising on style. From multifunctional furniture to strategic lighting, our experts share their secrets...
+                    </p>
+                    <div class="flex items-center justify-between mt-auto pt-6 border-t border-gray-100 dark:border-white/5">
+                        <div class="flex items-center space-x-3">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=100" alt="Author" class="w-10 h-10 rounded-full object-cover">
+                            <span class="text-sm font-bold">Elena Gomez</span>
+                        </div>
+                        <span class="text-xs text-gray-400">Oct 12, 2023</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Grid -->
+        <section class="py-10 px-4 md:px-8 max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Post 1 -->
+                <article class="group bg-white dark:bg-navy/30 rounded-2xl overflow-hidden shadow-lg border border-gray-100 dark:border-white/5" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-60 overflow-hidden relative">
+                        <img src="assets/images/res-2.jpg" alt="Post 1" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute top-4 left-4 bg-gold text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded">Construction</div>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center text-xs text-gray-400 mb-4">
+                            <i class="far fa-calendar-alt mr-2"></i> Oct 05, 2023
+                            <span class="mx-2">|</span>
+                            <i class="far fa-comments mr-2"></i> 12 Comments
+                        </div>
+                        <h3 class="text-xl font-bold mb-4 group-hover:text-gold transition-colors cursor-pointer">The Future of Sustainable Building in Nigeria</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-6 line-clamp-3">
+                            With rising energy costs, eco-friendly construction is no longer a luxury but a necessity. We explore the latest green materials available...
+                        </p>
+                        <a href="#" class="inline-flex items-center text-gold font-bold text-sm hover:translate-x-2 transition-transform">
+                            Read More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="group bg-white dark:bg-navy/30 rounded-2xl overflow-hidden shadow-lg border border-gray-100 dark:border-white/5" data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-60 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1503387762-592dea58ef23?auto=format&fit=crop&q=80&w=600" alt="Post 2" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute top-4 left-4 bg-gold text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded">Architecture</div>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center text-xs text-gray-400 mb-4">
+                            <i class="far fa-calendar-alt mr-2"></i> Sep 28, 2023
+                            <span class="mx-2">|</span>
+                            <i class="far fa-comments mr-2"></i> 8 Comments
+                        </div>
+                        <h3 class="text-xl font-bold mb-4 group-hover:text-gold transition-colors cursor-pointer">Modern Architectural Trends for Commercial Spaces</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-6 line-clamp-3">
+                            Open concepts and biophilic designs are reshaping the way we think about offices and shopping malls in 2024.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-gold font-bold text-sm hover:translate-x-2 transition-transform">
+                            Read More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="group bg-white dark:bg-navy/30 rounded-2xl overflow-hidden shadow-lg border border-gray-100 dark:border-white/5" data-aos="fade-up" data-aos-delay="300">
+                    <div class="h-60 overflow-hidden relative">
+                        <img src="assets/images/res-3.jpg" alt="Post 3" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute top-4 left-4 bg-gold text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded">Trends</div>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center text-xs text-gray-400 mb-4">
+                            <i class="far fa-calendar-alt mr-2"></i> Sep 15, 2023
+                            <span class="mx-2">|</span>
+                            <i class="far fa-comments mr-2"></i> 5 Comments
+                        </div>
+                        <h3 class="text-xl font-bold mb-4 group-hover:text-gold transition-colors cursor-pointer">Choosing the Right Color Palette for Your Living Room</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-6 line-clamp-3">
+                            Colors affect mood. Learn how to pick the perfect shades that reflect your personality and enhance your home's atmosphere.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-gold font-bold text-sm hover:translate-x-2 transition-transform">
+                            Read More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Post 4 -->
+                <article class="group bg-white dark:bg-navy/30 rounded-2xl overflow-hidden shadow-lg border border-gray-100 dark:border-white/5" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-60 overflow-hidden relative">
+                        <img src="assets/images/res-6.jpg" alt="Post 4" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute top-4 left-4 bg-gold text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded">Maintenance</div>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center text-xs text-gray-400 mb-4">
+                            <i class="far fa-calendar-alt mr-2"></i> Aug 30, 2023
+                            <span class="mx-2">|</span>
+                            <i class="far fa-comments mr-2"></i> 15 Comments
+                        </div>
+                        <h3 class="text-xl font-bold mb-4 group-hover:text-gold transition-colors cursor-pointer">5 Essential Home Maintenance Tips for Rainy Season</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-6 line-clamp-3">
+                            Protect your investment. Our guide to keeping your house safe and dry during the heavy Nigerian rains.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-gold font-bold text-sm hover:translate-x-2 transition-transform">
+                            Read More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Post 5 -->
+                <article class="group bg-white dark:bg-navy/30 rounded-2xl overflow-hidden shadow-lg border border-gray-100 dark:border-white/5" data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-60 overflow-hidden relative">
+                        <img src="assets/images/res-4.jpg" alt="Post 5" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute top-4 left-4 bg-gold text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded">Interior Design</div>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center text-xs text-gray-400 mb-4">
+                            <i class="far fa-calendar-alt mr-2"></i> Aug 22, 2023
+                            <span class="mx-2">|</span>
+                            <i class="far fa-comments mr-2"></i> 20 Comments
+                        </div>
+                        <h3 class="text-xl font-bold mb-4 group-hover:text-gold transition-colors cursor-pointer">Lighting: The Secret Ingredient of Luxury Interiors</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-6 line-clamp-3">
+                            Discover how layers of light can transform a room from ordinary to extraordinary. Tips on ambient, task, and accent lighting.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-gold font-bold text-sm hover:translate-x-2 transition-transform">
+                            Read More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Post 6 -->
+                <article class="group bg-white dark:bg-navy/30 rounded-2xl overflow-hidden shadow-lg border border-gray-100 dark:border-white/5" data-aos="fade-up" data-aos-delay="300">
+                    <div class="h-60 overflow-hidden relative">
+                        <img src="assets/images/res-5.jpg" alt="Post 6" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute top-4 left-4 bg-gold text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded">Smart Home</div>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex items-center text-xs text-gray-400 mb-4">
+                            <i class="far fa-calendar-alt mr-2"></i> Aug 10, 2023
+                            <span class="mx-2">|</span>
+                            <i class="far fa-comments mr-2"></i> 9 Comments
+                        </div>
+                        <h3 class="text-xl font-bold mb-4 group-hover:text-gold transition-colors cursor-pointer">Integrating AI and Smart Technology in New Builds</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-6 line-clamp-3">
+                            The future is here. How we are incorporating artificial intelligence into our construction process for smarter, safer homes.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-gold font-bold text-sm hover:translate-x-2 transition-transform">
+                            Read More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Pagination -->
+            <div class="flex justify-center mt-20 space-x-2">
+                <a href="#" class="w-12 h-12 flex items-center justify-center rounded-lg bg-gold text-white font-bold">1</a>
+                <a href="#" class="w-12 h-12 flex items-center justify-center rounded-lg bg-gray-100 dark:bg-navy/50 hover:bg-gold hover:text-white transition-colors font-bold">2</a>
+                <a href="#" class="w-12 h-12 flex items-center justify-center rounded-lg bg-gray-100 dark:bg-navy/50 hover:bg-gold hover:text-white transition-colors font-bold">3</a>
+                <a href="#" class="w-12 h-12 flex items-center justify-center rounded-lg bg-gray-100 dark:bg-navy/50 hover:bg-gold hover:text-white transition-colors font-bold"><i class="fas fa-chevron-right"></i></a>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="py-20 bg-navy text-white mt-10">
+            <div class="max-w-4xl mx-auto px-4 text-center" data-aos="zoom-in">
+                <h2 class="text-3xl font-bold mb-4">Subscribe to Our Newsletter</h2>
+                <p class="text-gray-400 mb-10">Get the latest design trends and construction tips delivered straight to your inbox.</p>
+                <form class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <input type="email" placeholder="Your Email Address" class="flex-1 px-6 py-4 rounded-lg bg-white/10 border border-white/20 focus:border-gold outline-none text-white">
+                    <button type="submit" class="px-10 py-4 bg-gold text-white font-bold rounded-lg hover:bg-white hover:text-navy transition-all">Subscribe Now</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <main-footer></main-footer>
+
+    <!-- JavaScript Files -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>
